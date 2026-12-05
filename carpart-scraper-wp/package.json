@@ -28,16 +28,16 @@
   "author": "Development Team",
   "license": "MIT",
   "devDependencies": {
-    "@playwright/test": "^1.63.0",
+    "@playwright/test": "^1.65.2",
     "@wordpress/block-editor": "^18.0.0",
     "@wordpress/blocks": "^16.1.0",
     "@wordpress/components": "^41.0.0",
     "@wordpress/data": "^10.56.0",
-    "@wordpress/element": "^8.8.0",
-    "@wordpress/i18n": "^6.29.0",
+    "@wordpress/element": "^10.3.0",
+    "@wordpress/i18n": "^7.2.0",
     "@wordpress/scripts": "^36.0.0",
     "@wordpress/server-side-render": "^6.32.0",
     "pa11y": "^10.0.0",
-    "pa11y-ci": "^4.1.1"
+    "pa11y-ci": "^5.0.0"
   }
 }
